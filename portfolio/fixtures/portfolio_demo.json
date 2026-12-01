@@ -1,0 +1,145 @@
+[
+  {
+    "model": "portfolio.project",
+    "pk": 2,
+    "fields": {
+      "title": "Website Portofóliu Pessoál",
+      "description": "Website portofóliu pesoál atu aprezenta hau nia perfil, edukasaun, abilidade, projetu no kontaktu. Dezenvolve ho Django no MySQL, ho Django Admin atu jere konteúdu.",
+      "technology": "Python, Django, MySQL, HTML, Bootstrap 5",
+      "image": "portfolio/images/Screenshot_2026-11-28_074106.png",
+      "project_url": "",
+      "created_at": "2026-11-09T09:48:15.922Z"
+    }
+  },
+  {
+    "model": "portfolio.project",
+    "pk": 3,
+    "fields": {
+      "title": "Sistema Informasaun Akademiku",
+      "description": "Website atu hatudu no buka informasaun akademika husi database db_info, inklui dadus alunu, docente, disiplina, departamentu, munisípiu, oráriu, tinan akademiku no valor.",
+      "technology": "PHP, MariaDB, HTML, CSS, JavaScript",
+      "image": "portfolio/images/Screenshot_2026-11-28_073614.png",
+      "project_url": "",
+      "created_at": "2026-11-26T22:47:12.226Z"
+    }
+  },
+  {
+    "model": "portfolio.project",
+    "pk": 4,
+    "fields": {
+      "title": "Sistema Jestaun Alunu no Valor",
+      "description": "Aplikasaun web atu aumenta, hatudu, edita no hamoos dadus alunu no valor akademiku. Sistema liga dadus alunu ho departamentu, munisípiu, disiplina, tinan akademiku no semestre.",
+      "technology": "PHP, MariaDB, HTML, CSS, JavaScript",
+      "image": "portfolio/images/Screenshot_2026-11-28_073928.png",
+      "project_url": "",
+      "created_at": "2026-11-26T22:49:05.194Z"
+    }
+  },
+  {
+    "model": "portfolio.project",
+    "pk": 5,
+    "fields": {
+      "title": "Sistema Pagamentu ba Professor/a",
+      "description": "Aplikasaun desktop ne’ebé dezenvolve ho Java no MySQL atu jere dadus pagamentu ba professor/a. MySQL rai dadus, no aplikasaun Java fó interface atu utilizadór jere informasaun pagamentu.",
+      "technology": "Java, MySQL",
+      "image": "portfolio/images/Screenshot_2026-11-28_075143.png",
+      "project_url": "",
+      "created_at": "2026-11-28T05:52:28.009Z"
+    }
+  },
+  {
+    "model": "portfolio.profile",
+    "pk": 1,
+    "fields": {
+      "full_name": "Jesualdo Silvestre Abel Pereira",
+      "photo": "profile/WhatsApp_Image_2026-11-27_at_05.06.16.jpeg",
+      "profession": "Estudante Engenharia Informatika",
+      "introduction": "Hau nia naran Jesualdo. Hau aprende programasaun ho Python, PHP no Java, no dezenvolve website ho Django no MySQL. Iha portofóliu ne’e, hau aprezenta hau nia perfil, edukasaun, abilidade no projetu sira.",
+      "biography": "Hau nia naran Jesualdo. Hau iha interese atu aprende programasaun no dezenvolvimentu website. Atualmente, hau aprende Python, PHP no Java, no uza Django ho MySQL atu harii website no jere dadus.\r\n\r\nLiuhusi prátika no projetu, hau aprende atu organiza kode, korrije erru no komprende oinsá sistema servisu. Hau nia objetivu mak dezenvolve hau nia abilidade atu bele kria aplikasaun ne’ebé ajuda rezolve nesesidade iha loron-loron.",
+      "birth_date": "2007-07-05",
+      "birthplace": "Dili/Cristo-Rei/Bidau Santana",
+      "email": "25141jesualdopereira@gmail.com",
+      "phone": "73002238"
+    }
+  },
+  {
+    "model": "portfolio.education",
+    "pk": 1,
+    "fields": {
+      "institution": "Universidade Nacional Timor Lorosa'e (UNTL)",
+      "level": "Enjeñaria Informátika — Semestre 4",
+      "start_year": 2025,
+      "end_year": null
+    }
+  },
+  {
+    "model": "portfolio.education",
+    "pk": 2,
+    "fields": {
+      "institution": "Eskola Tecnica Informatica de Dili (ETI-DILI)",
+      "level": "Ensinu Sekundáriu Tékniku — Informátika",
+      "start_year": 2022,
+      "end_year": 2024
+    }
+  },
+  {
+    "model": "portfolio.skill",
+    "pk": 1,
+    "fields": {
+      "name": "PHP"
+    }
+  },
+  {
+    "model": "portfolio.skill",
+    "pk": 2,
+    "fields": {
+      "name": "Java"
+    }
+  },
+  {
+    "model": "portfolio.skill",
+    "pk": 3,
+    "fields": {
+      "name": "Django"
+    }
+  },
+  {
+    "model": "portfolio.skill",
+    "pk": 4,
+    "fields": {
+      "name": "HTML"
+    }
+  },
+  {
+    "model": "portfolio.skill",
+    "pk": 5,
+    "fields": {
+      "name": "CSS"
+    }
+  },
+  {
+    "model": "portfolio.skill",
+    "pk": 6,
+    "fields": {
+      "name": "JavaScript"
+    }
+  },
+  {
+    "model": "portfolio.skill",
+    "pk": 7,
+    "fields": {
+      "name": "Mysql"
+    }
+  },
+  {
+    "model": "portfolio.experience",
+    "pk": 1,
+    "fields": {
+      "organization": "Sekretariadu Tekniku Administrasaun Eleitora DILI (STAE DILI)",
+      "position": "Estajiariu",
+      "start_date": "2024-02-22",
+      "end_date": "2024-04-24",
+      "description": "Durante estájiu iha departamentu Rekursus Umanus, hau ajuda organiza no arkiva dokumentu, hatama dadus no apoia tarefa administrativa loron-loron. Esperiénsia ne’e ajuda hau dezenvolve abilidade iha organizasaun, komunikasaun, responsabilidade no servisu hamutuk ho ekipa."
+    }
+  }
+]
